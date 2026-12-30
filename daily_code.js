@@ -1,1 +1,1 @@
-const DAILY_CODE = {"code": "KM", "expiresAt": 1798617540000, "fetchedAt": 1798614685000};
+const DAILY_CODE = {"code": "8S", "expiresAt": 1798703940000, "fetchedAt": 1798643483000};
